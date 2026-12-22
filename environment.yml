@@ -1,0 +1,9 @@
+name: llm-tutorial
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pip
+  - pip:
+      - torch
